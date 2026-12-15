@@ -31,6 +31,11 @@ lib/
 └── main.dart
 ```
 
+## Presentation
+
+Full Arabic/English project presentation with screenshots of every screen:
+- [Gor3aty_Presentation.pdf](docs/Gor3aty_Presentation.pdf)
+
 ## Run Locally
 
 ```bash

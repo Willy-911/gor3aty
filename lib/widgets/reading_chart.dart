@@ -30,6 +30,7 @@ class ReadingChart extends StatelessWidget {
         painter: _TrendChartPainter(
           readings: ordered,
           isBloodPressure: isBloodPressure,
+          fontFamily: DefaultTextStyle.of(context).style.fontFamily,
         ),
       ),
     );
@@ -39,10 +40,12 @@ class ReadingChart extends StatelessWidget {
 class _TrendChartPainter extends CustomPainter {
   final List<HealthReading> readings;
   final bool isBloodPressure;
+  final String? fontFamily;
 
   _TrendChartPainter({
     required this.readings,
     required this.isBloodPressure,
+    this.fontFamily,
   });
 
   @override
@@ -84,9 +87,10 @@ class _TrendChartPainter extends CustomPainter {
       ..color = AppTheme.border
       ..strokeWidth = 1;
 
-    final labelStyle = const TextStyle(
+    final labelStyle = TextStyle(
       color: AppTheme.textSecondary,
       fontSize: 10,
+      fontFamily: fontFamily,
     );
 
     for (int i = 0; i <= 2; i++) {
